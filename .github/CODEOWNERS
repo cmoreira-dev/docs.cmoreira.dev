@@ -1,0 +1,10 @@
+# A human signs off on risky paths (same list as .agents/protected-paths.txt).
+/.github/       @cassioliveiram
+/.agents/       @cassioliveiram
+/.claude/       @cassioliveiram
+/AGENTS.md      @cassioliveiram
+/CLAUDE.md      @cassioliveiram
+/renovate.json  @cassioliveiram
+/mkdocs.yml     @cassioliveiram
+/overrides/     @cassioliveiram
+/CNAME          @cassioliveiram

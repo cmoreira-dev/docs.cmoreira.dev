@@ -3,6 +3,11 @@ site_url: https://docs.cmoreira.dev/
 site_description: Platform notes - patterns, decisions and lessons learned.
 copyright: © 2025-2026 cmoreira.dev
 docs_dir: docs
+# Repo memory for agents and maintainers (AGENTS.md); kept in the repo, not published.
+exclude_docs: |
+  PRODUCT.md
+  LOG.md
+  adr/
 
 theme:
   name: material
