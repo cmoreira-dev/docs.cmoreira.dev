@@ -1,0 +1,15 @@
+# Paths that need a human sign-off (agent-guard fails, ai-review sends them to a human).
+# One Python fnmatch pattern per line, matched on the lowercased path; `*` also matches `/`.
+.github/*
+codeowners
+renovate.json
+agents.md
+*/agents.md
+claude.md
+*/claude.md
+.agents/*
+.claude/*
+# Site config and templates, custom domain
+mkdocs.yml
+overrides/*
+cname
